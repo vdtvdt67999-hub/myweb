@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>CV - Vũ Đức Toàn</title>
+
+<!-- Font chữ hacker style -->
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Share Tech Mono', monospace;
+    background: #000;
+    color: #00ff99;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.cv-container {
+    width: 900px;
+    background: #0a0a0a;
+    border: 2px solid #00ff99;
+    box-shadow: 0 0 25px #00ff99;
+}
+
+.header {
+    text-align: center;
+    padding: 30px;
+    border-bottom: 1px solid #00ff99;
+}
+
+.header img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 2px solid #00ff99;
+    box-shadow: 0 0 15px #00ff99;
+}
+
+.header h1 {
+    margin: 15px 0 5px;
+    font-size: 28px;
+    text-shadow: 0 0 10px #00ff99;
+}
+
+.header p {
+    color: #00cc77;
+}
+
+.content {
+    display: flex;
+}
+
+.left, .right {
+    padding: 25px;
+}
+
+.left {
+    width: 35%;
+    border-right: 1px solid #00ff99;
+}
+
+.right {
+    width: 65%;
+}
+
+h2 {
+    border-bottom: 1px solid #00ff99;
+    padding-bottom: 5px;
+    margin-top: 25px;
+    text-shadow: 0 0 8px #00ff99;
+}
+
+p, li {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+ul {
+    padding-left: 18px;
+}
+
+.skill {
+    margin-bottom: 12px;
+}
+
+.skill-bar {
+    background: #111;
+    height: 8px;
+    border: 1px solid #00ff99;
+}
+
+.skill-level {
+    height: 8px;
+    background: #00ff99;
+    box-shadow: 0 0 10px #00ff99;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #00ff99;
+    color: #00cc77;
+    font-size: 13px;
+}
+
+/* Hiệu ứng nhấp nháy hacker */
+@keyframes blink {
+    0% {opacity: 1;}
+    50% {opacity: 0.4;}
+    100% {opacity: 1;}
+}
+
+.cursor {
+    animation: blink 1s infinite;
+}
+</style>
+</head>
+
+<body>
+
+<div class="cv-container">
+    <div class="header">
+        <img src="https://via.placeholder.com/130" alt="Ảnh đại diện">
+        <h1>VŨ ĐỨC TOÀN<span class="cursor">_</span></h1>
+        <p>Học sinh lớp 12 | Định hướng ngành Công nghệ Thông tin</p>
+    </div>
+
+    <div class="content">
+        <!-- Cột trái -->
+        <div class="left">
+            <h2>THÔNG TIN</h2>
+            <p>Ngày sinh: 19/10/2008</p>
+            <p>Điện thoại: 0987 123 456</p>
+            <p>Email: vuductoan@gmail.com</p>
+            <p>Địa chỉ: Gia Lai, Việt Nam</p>
+
+            <h2>KỸ NĂNG</h2>
+
+            <div class="skill">
+                <p>HTML & CSS</p>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width: 85%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>Tin học văn phòng</p>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width: 75%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>Làm việc nhóm</p>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width: 80%;"></div>
+                </div>
+            </div>
+
+            <h2>SỞ THÍCH</h2>
+            <ul>
+                <li>Lập trình</li>
+                <li>Khám phá công nghệ mới</li>
+                <li>Tham gia hoạt động tình nguyện</li>
+            </ul>
+        </div>
+
+        <!-- Cột phải -->
+        <div class="right">
+            <h2>MỤC TIÊU</h2>
+            <p>
+                Trở thành sinh viên ngành Công nghệ Thông tin,
+                phát triển kỹ năng lập trình và tham gia các dự án thực tế.
+                Không ngừng học hỏi và nâng cao tư duy logic.
+            </p>
+
+            <h2>HỌC VẤN</h2>
+            <p><strong>THPT Số 2 Nguyễn Bỉnh Khiêm</strong> (2023 - 2026)</p>
+            <ul>
+                <li>Lớp 12A7</li>
+                <li>Học sinh giỏi 3 năm liên tiếp</li>
+                <li>Điểm trung bình lớp 11: 8.7</li>
+            </ul>
+
+            <h2>HOẠT ĐỘNG</h2>
+            <ul>
+                <li>Thành viên CLB công nghệ của trường</li>
+                <li>Tham gia chiến dịch tình nguyện</li>
+                <li>Tham gia cuộc thi Khoa học kỹ thuật</li>
+            </ul>
+
+            <h2>CHỨNG CHỈ</h2>
+            <ul>
+                <li>Hoàn thành khóa học HTML & CSS cơ bản</li>
+                <li>Chứng chỉ Tin học ứng dụng</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        >> SYSTEM READY | CV HỌC SINH LỚP 12 - 2026
+    </div>
+</div>
+
+</body>
+</html>
